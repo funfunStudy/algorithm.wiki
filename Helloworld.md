@@ -27,4 +27,6 @@ Hello, 조백규!
 
 [Scala](https://github.com/funfunStudy/algorithm/blob/master/scala/src/main/scala/HelloWorld.scala)
 
-[Haskell](https://github.com/funfunStudy/algorithm/blob/master/java/src/main/java/HelloWorld.java)
+[Haskell](https://github.com/funfunStudy/algorithm/blob/master/haskell/src/main/haskell/helloworld/Main.hs)
+
+[Javascript](https://github.com/funfunStudy/algorithm/blob/master/javascript/src/scripts/HelloWorld.js)
