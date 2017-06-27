@@ -64,7 +64,7 @@ Priyanka는 인형을 사러 상점에 갔습니다. 상점에는 N개의 인형
 ### 풀이결과
 [Java](https://github.com/funfunStudy/algorithm/blob/master/java/src/main/java/HelloWorld.java)
 
-[Kotlin](https://github.com/funfunStudy/algorithm/blob/master/kotlin/src/main/kotlin/HelloWorld.kt)
+[Kotlin-명인,재용](https://github.com/funfunStudy/algorithm/blob/master/kotlin/src/main/kotlin/PriyankaAndToys.kt)
 
 [Scala](https://github.com/funfunStudy/algorithm/blob/master/scala/src/main/scala/HelloWorld.scala)
 
