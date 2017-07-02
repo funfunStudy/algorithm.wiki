@@ -72,4 +72,4 @@ Priyanka는 인형을 사러 상점에 갔습니다. 상점에는 N개의 인형
 
 [Javascript](https://github.com/funfunStudy/algorithm/blob/master/javascript/src/scripts/HelloWorld.js)
 
-[Swift - 문범](https://github.com/funfunStudy/algorithm/blob/master/swift/PriyankaAndToys/PriyankaAndToys/main.swift)
+[Swift-문범](https://github.com/funfunStudy/algorithm/blob/master/swift/PriyankaAndToys/PriyankaAndToys/main.swift)
