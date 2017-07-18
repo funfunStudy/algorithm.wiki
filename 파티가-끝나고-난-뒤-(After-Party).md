@@ -26,3 +26,4 @@
 ```
 
 ### 풀이결과
+[Kotlin - 명인](https://github.com/funfunStudy/algorithm/blob/master/kotlin/src/main/kotlin/AfterParty.kt)
