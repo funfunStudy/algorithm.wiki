@@ -29,3 +29,4 @@
 
 ### 풀이결과
 [Kotlin - 명인](https://github.com/funfunStudy/algorithm/blob/master/kotlin/src/main/kotlin/DigitalRoot.kt)
+[JS - 새미](https://github.com/funfunStudy/algorithm/blob/master/javascript/src/scripts/DigitalRoot.js)
