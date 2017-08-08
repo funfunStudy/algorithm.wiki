@@ -32,3 +32,6 @@ A.I.는 LIBe에게 이를 이번 대회 문제로 출제할 것을 제안하였�
 7 7
 30 10
 ```
+
+# 풀이
+(문범, 새미)[https://github.com/funfunStudy/algorithm/tree/master/swift/DrawRect/DrawRect]
