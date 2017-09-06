@@ -14,4 +14,6 @@ X	X	X	X	X
 
 가 있다면 넓이는 9가 되므로 9를 반환해 주면 됩니다.
 
+# 풀이결과
+[kotlin-(명인, 허금)](https://github.com/funfunStudy/algorithm/blob/master/kotlin/src/main/kotlin/FindLargestSquare.kt)
 
