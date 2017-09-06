@@ -34,5 +34,5 @@ A.I.는 LIBe에게 이를 이번 대회 문제로 출제할 것을 제안하였�
 ```
 
 # 풀이결과
-[Swift - 문범, 새미](https://github.com/funfunStudy/algorithm/tree/master/swift/DrawRect/DrawRect)
+[Swift - 문범, 새미](https://github.com/funfunStudy/algorithm/tree/master/swift/DrawRect/DrawRect)   
 [Kotlin - 명인, 재용?](https://github.com/funfunStudy/algorithm/blob/master/kotlin/src/main/kotlin/DrawRect.kt)
