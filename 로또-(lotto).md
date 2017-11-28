@@ -64,4 +64,4 @@
 
 ### 풀이결과
 
-
+- [Java - 조명진, 조재용](https://github.com/funfunStudy/algorithm/blob/master/java/src/main/java/Lotto.java)
