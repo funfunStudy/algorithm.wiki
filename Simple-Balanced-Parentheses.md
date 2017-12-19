@@ -28,3 +28,5 @@
 
 # 문제풀이
 - [JS - 새미](https://github.com/funfunStudy/algorithm/blob/master/javascript/src/scripts/SimpleBalancedParentheses.js)
+- [Haskell - 조재용](https://github.com/funfunStudy/algorithm/blob/master/haskell/src/main/haskell/simpleBalancedParentheses/Main.hs)
+- [Kotlin - 우명인](https://github.com/funfunStudy/algorithm/blob/master/kotlin/src/main/kotlin/SimpleBalancedParentheses.kt)
