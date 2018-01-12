@@ -10,17 +10,25 @@ RGB거리에 사는 사람들은 집을 빨강, 초록, 파랑중에 하나로 �
 첫째 줄에 모든 집을 칠할 때 드는 비용의 최솟값을 출력한다.
 
 # 예제 입력
-3<br/>
-26 40 83<br/>
-49 60 57<br/>
-13 89 99<br/>
-
-3<br/>
-1 20 30<br/>
-50 5 6<br/>
-9 3 7<br/>
+```
+3
+26 40 83
+49 60 57
+13 89 99
+```
+```
+3
+1 20 30
+50 5 6
+9 3 7
+```
 
 # 예제 출력
+```
 96
-
 10
+```
+
+# 풀이결과
+- [Scala #1 - sungjk, kimdaesap](https://github.com/funfunStudy/algorithm/blob/master/scala/src/main/scala/RGBDistance.scala)
+- [Scala #2](https://github.com/funfunStudy/algorithm/blob/master/scala/src/main/scala/RgbDistance2.scala)
