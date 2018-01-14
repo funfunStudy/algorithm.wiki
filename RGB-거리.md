@@ -32,3 +32,4 @@ RGB거리에 사는 사람들은 집을 빨강, 초록, 파랑중에 하나로 �
 # 풀이결과
 - [Scala #1 - sungjk, kimdaesap](https://github.com/funfunStudy/algorithm/blob/master/scala/src/main/scala/RGBDistance.scala)
 - [Scala #2](https://github.com/funfunStudy/algorithm/blob/master/scala/src/main/scala/RgbDistance2.scala)
+- [Kotlin #1 - myeongin, gyooha](https://github.com/funfunStudy/algorithm/blob/master/kotlin/src/main/kotlin/StreetRgb.kt)
