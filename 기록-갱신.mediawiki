@@ -12,7 +12,7 @@ Game  Score  Minimum  Maximum   Min Max
 주어진 마리아의 점수로 최고점수와 최저점수를 갱신한 횟수를 찾아서 출력 하시오.
 
 
-* 기능 설명
+### 기능 설명
 경기 점수 배열을 입력 받고, 최고점수와 최저점수의 갱신횟수를 포함한 배열형식으로 출력한다.
 
 [0] = 최고 점수 갱신 횟수
@@ -20,18 +20,18 @@ Game  Score  Minimum  Maximum   Min Max
 [1] = 최저 점수 갱신 횟수
 
 
-* 제약조건
+### 제약조건
 1 <= n < 1000
 
 0 <= scores[i] <= 10**8
 
-* 입력 형식
+### 입력 형식
 1줄 : 경기수, n
 
 2줄 : 공백으로 구분된 경기별 점수
 
 
-* 출력 형식
+### 출력 형식
 공백으로 나뉘어진 형태로 최고점수 갱신 횟수와 최저점수 갱신 횟수를 출력한다.
 
 
@@ -66,9 +66,9 @@ Sample Output 1
 4 0
 ```
 
-* 출처
+### 출처
 https://www.hackerrank.com/challenges/breaking-best-and-worst-records/problem
 
 
-* 풀이
+### 풀이
 [Kotlin - 김규하, 조재용](https://github.com/funfunStudy/algorithm/blob/master/kotlin/src/main/kotlin/RefreshRecord.kt)
