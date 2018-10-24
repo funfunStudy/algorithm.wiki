@@ -74,3 +74,7 @@ Sample Output 1
 
 출처
 https://www.hackerrank.com/challenges/breaking-best-and-worst-records/problem
+
+풀이
+
+[Kotlin - (규하, 재용)](https://github.com/funfunStudy/algorithm/blob/master/kotlin/src/main/kotlin/RefreshRecord.kt)
