@@ -28,3 +28,4 @@ progresses	speeds	        return
 https://programmers.co.kr/learn/courses/30/lessons/42586
 
 ### 풀이
+- [하스켈 #1 - 찬호, 재용](https://github.com/funfunStudy/algorithm/blob/master/haskell/src/main/haskell/programmers/Main.hs)
