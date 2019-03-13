@@ -116,3 +116,10 @@
 ```
 3
 ```
+
+
+
+# 풀이결과
+- [Haskell 트리플스탭 - 찬호, 재용](https://github.com/funfunStudy/algorithm/blob/master/haskell/src/main/haskell/triplestep/Main.hs)
+- [Haskell 문자열압축 - 찬호, 재용](https://github.com/funfunStudy/algorithm/blob/master/haskell/src/main/haskell/stringzip/Main.hs)
+
