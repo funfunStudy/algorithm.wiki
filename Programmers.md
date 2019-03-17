@@ -29,3 +29,5 @@ https://programmers.co.kr/learn/courses/30/lessons/42586
 
 ### 풀이
 - [하스켈 #1 - 찬호, 재용](https://github.com/funfunStudy/algorithm/blob/master/haskell/src/main/haskell/programmers/Main.hs)
+
+- [Kotlin - 금, 규하](https://github.com/funfunStudy/algorithm/blob/master/kotlin/src/main/kotlin/Programmers.kt)
